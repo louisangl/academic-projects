@@ -24,7 +24,7 @@ Points techniques en cours de développement :
 ## Optimisation de Trajectoires — Algorithme Génétique
 
 **ENAC — Projet de programmation fonctionnelle**  
-**Stack : [à compléter — OCaml / Haskell / autre]**
+**Stack : OCaml
 
 Conception d'un algorithme génétique pour l'optimisation de trajectoires 2D en espace contraint. Le problème : trouver un chemin minimisant la consommation (proxy distance + courbure) entre deux points en présence d'obstacles, en faisant évoluer une population de solutions candidates par sélection, croisement et mutation.
 
